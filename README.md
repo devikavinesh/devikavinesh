@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hi there 👋, I'm Devika P
 
-<!--
-**devikavinesh/devikavinesh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 👩‍💻 Aspiring Software Developer
 
-Here are some ideas to get you started:
+I'm a final-year Diploma student in Computer Engineering at A.K.N.M. Government Polytechnic College, Kerala.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 Computer Engineering Student
+- 💻 Interested in Software Development
+- 🌱 Currently learning React and Web Development
+- 🏢 Completed a 1-month React Internship at GoFree Lab Technology, Kochi
+- 🚀 Interested in building real-world projects
+
+### 🛠️ Technical Skills
+
+- C
+- Python
+- Java
+- HTML
+- CSS
+- JavaScript
+- React
+- Next.js
+- Firebase
+
+### 📂 Academic Projects
+
+**1. Student Attendance Management System**
+- Developed using Next.js and Firebase.
+- Designed for Admin, Teacher and Student roles.
+
+**2. Indoor Navigation System**
+- Academic project focused on indoor navigation.
+
+### 🌐 Connect With Me
+
+- Email: devikavinesh012@gmail.com
+
+### ✨ My Goal
+
+To become a skilled Software Developer and continuously learn new technologies.
+
